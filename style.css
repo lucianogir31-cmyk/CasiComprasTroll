@@ -1,0 +1,37 @@
+/* Custom Styles - Casi Compras (ESET UNQ Edición Definitiva) */
+
+body {
+    user-select: none;
+    background-color: #f8fafc;
+}
+
+/* Cursor personalizado lento/torpe */
+body.custom-cursor-active {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="%23dc2626"><path d="M7 2l12 11.2-5.8.5 3.3 7.3-2.2 1-3.2-7.4L7 19z"/></svg>'), auto !important;
+}
+
+/* Botón evasivo dinámico que se mueve por toda la pantalla */
+.evasive-btn {
+    transition: transform 0.05s ease-out, width 0.1s ease-out, font-size 0.1s ease-out;
+}
+
+/* Scrollbar personalizado ESET (Rojo y Blanco) */
+::-webkit-scrollbar {
+    width: 14px;
+}
+
+::-webkit-scrollbar-track {
+    background: #ffffff;
+    border: 2px solid #dc2626;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #dc2626;
+    border: 3px solid #ffffff;
+}
+
+.captcha-box-alt {
+    background-image: radial-gradient(#dc2626 15%, transparent 16%), radial-gradient(#000 15%, transparent 16%);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+}
